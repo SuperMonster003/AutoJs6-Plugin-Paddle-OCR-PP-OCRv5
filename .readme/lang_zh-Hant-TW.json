@@ -45,5 +45,25 @@
   "text_link_autojs6_ocr_docs": "AutoJs6 OCR 文件",
   "text_link_paddleocr_official": "PaddleOCR 官方專案",
   "text_link_model_source": "PP-OCRv5 ONNX 模型源",
-  "text_link_onnxruntime_android": "ONNX Runtime Android 文件"
+  "text_link_onnxruntime_android": "ONNX Runtime Android 文件",
+  "instruction_p_what": "Paddle OCR (PP-OCRv5) 為 AutoJs6 指令碼辨識螢幕或圖片中的文字, 辨識在本機離線完成. 可以僅取得文字, 也可以同時取得每段文字的信賴度與位置, 用於尋找介面上的文字或讀取圖片內容.",
+  "instruction_h3_start": "開始使用",
+  "instruction_start_steps": [
+    "確認 AutoJs6 外掛中心裡本外掛已啟用.",
+    "在指令碼中呼叫 `ocr.paddle()` 辨識目前螢幕, 或呼叫 `ocr.paddle(\"圖片路徑\")` 辨識圖片檔案, 範例見下文."
+  ],
+  "instruction_h3_script": "在指令碼中使用",
+  "instruction_p_script_screen": "辨識目前螢幕上的文字, 傳回文字陣列 (首次執行時會要求螢幕擷取權限):",
+  "instruction_p_script_file": "辨識圖片檔案中的文字:",
+  "instruction_p_script_detect": "需要信賴度與位置時改用 `detect`, 每項結果包含文字, 信賴度與矩形範圍:",
+  "instruction_script_notes": [
+    "本外掛有多個變體: Mobile (預設), Server (高精確度), 以及 English, Korean, Latin, Thai, Greek, Arabic 等多語言變體. 辨識韓文, 泰文, 阿拉伯文等文字時請安裝對應的變體.",
+    "安裝了多個 Paddle OCR 外掛時, 預設使用的外掛可以在本外掛設定頁的 \"變體優先順序\" 中調整; 也可以在呼叫時指定, 例如 `ocr.paddle(\"./test.png\", { variant: \"v5\", profile: \"server\" })`."
+  ],
+  "instruction_h3_requirements": "執行需求",
+  "instruction_requirements": [
+    "Android 8.0 或更高版本, AutoJs6 6.8.0 或更高版本.",
+    "辨識螢幕時需要允許 AutoJs6 擷取螢幕畫面."
+  ],
+  "instruction_p_more": "更多用法 (辨識區域, 結果篩選等) 見 AutoJs6 文件的 [光學字元識別 (OCR)]({{ docs_ocr_url }}) 章節."
 }

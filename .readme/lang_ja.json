@@ -45,5 +45,25 @@
   "text_link_autojs6_ocr_docs": "AutoJs6 OCR ドキュメント",
   "text_link_paddleocr_official": "PaddleOCR 公式プロジェクト",
   "text_link_model_source": "PP-OCRv5 ONNX モデルソース",
-  "text_link_onnxruntime_android": "ONNX Runtime Android ドキュメント"
+  "text_link_onnxruntime_android": "ONNX Runtime Android ドキュメント",
+  "instruction_p_what": "Paddle OCR (PP-OCRv5) は, AutoJs6 のスクリプトのために画面や画像内の文字を認識します. 認識は端末上で完全にオフラインで行われます. 文字だけを取得することも, 各テキストの信頼度と位置も合わせて取得することもでき, 画面上の文字を探したり画像の内容を読み取ったりするのに使えます.",
+  "instruction_h3_start": "はじめに",
+  "instruction_start_steps": [
+    "AutoJs6 のプラグインセンターでこのプラグインが有効になっていることを確認します.",
+    "スクリプトで `ocr.paddle()` を呼び出すと現在の画面を認識し, `ocr.paddle(\"画像のパス\")` を呼び出すと画像ファイルを認識します. 例は下記を参照してください."
+  ],
+  "instruction_h3_script": "スクリプトでの使い方",
+  "instruction_p_script_screen": "現在の画面上の文字を認識し, 文字列の配列を返します (初回実行時にスクリーンキャプチャの権限を求めます):",
+  "instruction_p_script_file": "画像ファイル内の文字を認識します:",
+  "instruction_p_script_detect": "信頼度と位置も必要な場合は `detect` を使います. 各結果には文字, 信頼度, 矩形範囲が含まれます:",
+  "instruction_script_notes": [
+    "このプラグインには複数のバリアントがあります: Mobile (既定), Server (高精度), および English, Korean, Latin, Thai, Greek, Arabic などの多言語バリアント. 韓国語, タイ語, アラビア語などの文字を認識するには, 対応するバリアントをインストールしてください.",
+    "複数の Paddle OCR プラグインがインストールされている場合, 既定で使うプラグインはこのプラグインの設定画面の \"バリアント優先度\" で調整できます. 呼び出し時に指定することもできます. 例: `ocr.paddle(\"./test.png\", { variant: \"v5\", profile: \"server\" })`."
+  ],
+  "instruction_h3_requirements": "動作要件",
+  "instruction_requirements": [
+    "Android 8.0 以降, AutoJs6 6.8.0 以降.",
+    "画面を認識するには, AutoJs6 にスクリーンキャプチャを許可する必要があります."
+  ],
+  "instruction_p_more": "認識範囲の指定や結果の絞り込みなど, その他の使い方は AutoJs6 ドキュメントの [Optical Character Recognition (OCR)]({{ docs_ocr_url }}) の章を参照してください."
 }

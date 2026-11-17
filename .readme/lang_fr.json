@@ -45,5 +45,25 @@
   "text_link_autojs6_ocr_docs": "Documentation OCR AutoJs6",
   "text_link_paddleocr_official": "Projet officiel PaddleOCR",
   "text_link_model_source": "Source des modeles ONNX PP-OCRv5",
-  "text_link_onnxruntime_android": "Documentation ONNX Runtime Android"
+  "text_link_onnxruntime_android": "Documentation ONNX Runtime Android",
+  "instruction_p_what": "Paddle OCR (PP-OCRv5) reconnaît le texte affiché à l'écran ou contenu dans des images pour les scripts AutoJs6, entièrement hors ligne sur l'appareil. Il peut renvoyer le texte seul, ou aussi la confiance et la position de chaque fragment de texte, pour trouver du texte à l'écran ou lire le contenu d'images.",
+  "instruction_h3_start": "Prise en main",
+  "instruction_start_steps": [
+    "Vérifiez que ce plugin est activé dans le centre des plugins d'AutoJs6.",
+    "Appelez `ocr.paddle()` dans un script pour reconnaître l'écran actuel, ou `ocr.paddle(\"chemin/vers/image\")` pour reconnaître un fichier image; voir les exemples ci-dessous."
+  ],
+  "instruction_h3_script": "Utilisation dans les scripts",
+  "instruction_p_script_screen": "Reconnaître le texte de l'écran actuel et renvoyer un tableau de chaînes (la première exécution demande l'autorisation de capture d'écran):",
+  "instruction_p_script_file": "Reconnaître le texte d'un fichier image:",
+  "instruction_p_script_detect": "Utilisez `detect` lorsque la confiance et la position sont aussi nécessaires; chaque résultat contient le texte, sa confiance et son rectangle englobant:",
+  "instruction_script_notes": [
+    "Ce plugin existe en plusieurs variantes: Mobile (par défaut), Server (haute précision) et des variantes multilingues comme English, Korean, Latin, Thai, Greek et Arabic. Installez la variante correspondante pour reconnaître le coréen, le thaï, l'arabe et d'autres écritures.",
+    "Lorsque plusieurs plugins Paddle OCR sont installés, celui utilisé par défaut se règle dans \"Priorité de variante\" sur l'écran des paramètres de ce plugin, ou s'indique à chaque appel, par exemple `ocr.paddle(\"./test.png\", { variant: \"v5\", profile: \"server\" })`."
+  ],
+  "instruction_h3_requirements": "Prérequis",
+  "instruction_requirements": [
+    "Android 8.0 ou version ultérieure et AutoJs6 6.8.0 ou version ultérieure.",
+    "La reconnaissance de l'écran nécessite d'autoriser AutoJs6 à capturer l'écran."
+  ],
+  "instruction_p_more": "Pour d'autres usages, comme les zones de reconnaissance et le filtrage des résultats, consultez le chapitre [Optical Character Recognition (OCR)]({{ docs_ocr_url }}) de la documentation AutoJs6."
 }
