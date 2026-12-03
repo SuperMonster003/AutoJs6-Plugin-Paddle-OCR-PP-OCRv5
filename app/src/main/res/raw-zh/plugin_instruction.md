@@ -38,4 +38,4 @@ results
 - Android 8.0 或更高版本, AutoJs6 6.8.0 或更高版本.
 - 识别屏幕时需要允许 AutoJs6 截图.
 
-更多用法 (识别区域, 结果筛选等) 见 AutoJs6 文档的 [光学字符识别 (OCR)](https://docs.autojs6.com/#/ocr) 章节.
+更多用法 (识别区域, 结果筛选等) 见 AutoJs6 文档的 [光学字符识别 (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) 章节.

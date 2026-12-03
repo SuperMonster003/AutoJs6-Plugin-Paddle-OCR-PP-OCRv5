@@ -93,7 +93,7 @@ ocr.paddle.recognizeText(img);
 ocr.paddle("test.png");
 ```
 
-Дополнительные примеры использования см. в разделе [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) документации AutoJs6.
+Дополнительные примеры использования см. в разделе [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) документации AutoJs6.
 
 ******
 
@@ -192,7 +192,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Документация AutoJs6 OCR: https://docs.autojs6.com/#/ocr
+- Документация AutoJs6 OCR: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - Официальный проект PaddleOCR: https://github.com/PaddlePaddle/PaddleOCR
 - Источник ONNX моделей PP-OCRv5: https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0
 - Документация ONNX Runtime Android: https://onnxruntime.ai/docs/tutorials/mobile/deploy-android.html

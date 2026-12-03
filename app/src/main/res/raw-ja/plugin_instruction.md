@@ -38,4 +38,4 @@ results
 - Android 8.0 以降, AutoJs6 6.8.0 以降.
 - 画面を認識するには, AutoJs6 にスクリーンキャプチャを許可する必要があります.
 
-認識範囲の指定や結果の絞り込みなど, その他の使い方は AutoJs6 ドキュメントの [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) の章を参照してください.
+認識範囲の指定や結果の絞り込みなど, その他の使い方は AutoJs6 ドキュメントの [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) の章を参照してください.

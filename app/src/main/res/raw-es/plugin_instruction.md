@@ -38,4 +38,4 @@ results
 - Android 8.0 o posterior y AutoJs6 6.8.0 o posterior.
 - Para reconocer la pantalla hay que permitir que AutoJs6 capture la pantalla.
 
-Para más usos, como las regiones de reconocimiento y el filtrado de resultados, consulte el capítulo [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) de la documentación de AutoJs6.
+Para más usos, como las regiones de reconocimiento y el filtrado de resultados, consulte el capítulo [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) de la documentación de AutoJs6.

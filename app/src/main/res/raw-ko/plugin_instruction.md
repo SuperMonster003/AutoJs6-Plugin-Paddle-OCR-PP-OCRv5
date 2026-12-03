@@ -38,4 +38,4 @@ results
 - Android 8.0 이상, AutoJs6 6.8.0 이상.
 - 화면을 인식하려면 AutoJs6의 화면 캡처를 허용해야 합니다.
 
-인식 영역 지정, 결과 필터링 등 더 많은 사용법은 AutoJs6 문서의 [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) 장을 참고하세요.
+인식 영역 지정, 결과 필터링 등 더 많은 사용법은 AutoJs6 문서의 [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) 장을 참고하세요.

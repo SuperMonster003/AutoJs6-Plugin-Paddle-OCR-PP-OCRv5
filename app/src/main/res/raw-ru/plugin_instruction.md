@@ -38,4 +38,4 @@ results
 - Android 8.0 или новее, AutoJs6 6.8.0 или новее.
 - Для распознавания экрана нужно разрешить AutoJs6 делать снимок экрана.
 
-Другие способы использования, например области распознавания и фильтрация результатов, описаны в главе [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) документации AutoJs6.
+Другие способы использования, например области распознавания и фильтрация результатов, описаны в главе [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) документации AutoJs6.

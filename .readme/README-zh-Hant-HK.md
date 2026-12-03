@@ -93,7 +93,7 @@ ocr.paddle.recognizeText(img);
 ocr.paddle("test.png");
 ```
 
-更多使用方式, 可參閲 AutoJs6 應用文檔的 [光學字符識別 (OCR)](https://docs.autojs6.com/#/ocr) 章節.
+更多使用方式, 可參閲 AutoJs6 應用文檔的 [光學字符識別 (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) 章節.
 
 ******
 
@@ -192,7 +192,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 OCR 文檔: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR 文檔: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - PaddleOCR 官方項目: https://github.com/PaddlePaddle/PaddleOCR
 - PP-OCRv5 ONNX 模型源: https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0
 - ONNX Runtime Android 文檔: https://onnxruntime.ai/docs/tutorials/mobile/deploy-android.html

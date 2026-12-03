@@ -38,4 +38,4 @@ results
 - Android 8.0 或更高版本, AutoJs6 6.8.0 或更高版本.
 - 辨識螢幕時需要允許 AutoJs6 擷取螢幕畫面.
 
-更多用法 (辨識區域, 結果篩選等) 見 AutoJs6 文件的 [光學字元識別 (OCR)](https://docs.autojs6.com/#/ocr) 章節.
+更多用法 (辨識區域, 結果篩選等) 見 AutoJs6 文件的 [光學字元識別 (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) 章節.

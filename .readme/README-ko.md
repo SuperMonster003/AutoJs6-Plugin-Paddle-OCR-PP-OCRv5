@@ -93,7 +93,7 @@ ocr.paddle.recognizeText(img);
 ocr.paddle("test.png");
 ```
 
-더 많은 사용 예는 AutoJs6 문서의 [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) 섹션을 참고하세요.
+더 많은 사용 예는 AutoJs6 문서의 [Optical Character Recognition (OCR)](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) 섹션을 참고하세요.
 
 ******
 
@@ -192,7 +192,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 OCR 문서: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR 문서: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - PaddleOCR 공식 프로젝트: https://github.com/PaddlePaddle/PaddleOCR
 - PP-OCRv5 ONNX 모델 소스: https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0
 - ONNX Runtime Android 문서: https://onnxruntime.ai/docs/tutorials/mobile/deploy-android.html
