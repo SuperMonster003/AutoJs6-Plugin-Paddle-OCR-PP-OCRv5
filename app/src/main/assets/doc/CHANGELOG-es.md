@@ -4,6 +4,13 @@
 
 ******
 
+# v1.0.6
+
+###### 2026/12/03
+
+* `Mejora` Se reescribieron las instrucciones del Centro de plugins en tres partes: primeros pasos, uso en scripts y requisitos
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 # v1.0.5
 
 ###### 2026/11/04

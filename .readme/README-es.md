@@ -115,6 +115,13 @@ python scripts\prepare_ppocrv5_assets.py --profile all
 
 ******
 
+# v1.0.6
+
+###### 2026/12/03
+
+* `Mejora` Se reescribieron las instrucciones del Centro de plugins en tres partes: primeros pasos, uso en scripts y requisitos
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 # v1.0.5
 
 ###### 2026/11/04
@@ -128,17 +135,6 @@ python scripts\prepare_ppocrv5_assets.py --profile all
 
 * `Correccion` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
 * `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
-
-# v1.0.3
-
-###### 2026/09/13
-
-* `Correccion` La versión y las ABI del centro de complementos coinciden con el APK instalado
-* `Correccion` La imagen codificada admite hasta 64 MiB mediante descriptores de archivo y tuberías
-* `Correccion` Las fechas de versión mantienen un formato uniforme en inglés
-* `Mejora` Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga
-* `Mejora` Las imágenes admiten hasta 16777216 píxeles; los búferes de imagen sin procesar se limitan a 64 MiB
-* `Mejora` Ampliar el empaquetado de ABI nativas y los metadatos del complemento a arm64-v8a, armeabi-v7a, x86 y x86_64, con APK universales e individuales coherentes
 
 ##### Para mas historial de versiones
 

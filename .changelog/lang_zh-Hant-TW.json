@@ -5,6 +5,13 @@
   "changelog_label_improvement": "優化",
   "changelog_label_dependency": "相依性",
   "$data": {
+    "v1.0.6": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "外掛中心中的使用說明重新撰寫, 分為開始使用, 在指令碼中使用與執行需求三部分",
+        "指向 autojs6.com 的連結改為 GitHub 上的網址 (該網域將於 2027 年 3 月到期)"
+      ]
+    },
     "v1.0.5": {
       "released_date": "2026/11/04",
       "fix": [

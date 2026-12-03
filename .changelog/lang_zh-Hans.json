@@ -5,6 +5,13 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "v1.0.6": {
+      "released_date": "2026/12/03",
+      "improvement": [
+        "插件中心中的使用说明重新编写, 分为开始使用, 在脚本中使用与运行要求三部分",
+        "指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)"
+      ]
+    },
     "v1.0.5": {
       "released_date": "2026/11/04",
       "fix": [
