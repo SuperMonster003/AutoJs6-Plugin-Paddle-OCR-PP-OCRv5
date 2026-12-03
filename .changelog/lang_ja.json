@@ -6,7 +6,7 @@
   "changelog_label_dependency": "依存関係",
   "$data": {
     "v1.0.6": {
-      "released_date": "2026/12/03",
+      "released_date": "2026/12/04",
       "improvement": [
         "プラグインセンターの使い方の説明を, はじめに, スクリプトでの使い方, 動作要件の 3 部構成に書き直し",
         "autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)"

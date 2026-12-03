@@ -117,7 +117,7 @@ python scripts\prepare_ppocrv5_assets.py --profile all
 
 # v1.0.6
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `優化` 插件中心中的使用說明重新編寫, 分為開始使用, 在腳本中使用與運行要求三部分
 * `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
